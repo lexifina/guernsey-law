@@ -1,61 +1,89 @@
 # Clergy Pensions Channel Islands Order 1968
 
-Statutory Instruments
+- 🇹🇼 台灣
 
-## 1968 No. 1698
+- 🇯🇵 日本
 
-ECCLESIASTICAL LAW
+- 🇰🇷 대한민국
 
-CLERGY PENSIONS
+- 🇨🇳 中国
 
-## The Clergy Pensions (Channel Islands) Order 1968
+- 🇭🇰 香港
 
-Made
+- 🇸🇬 Singapore
 
-25th October 1968
+- 🇹🇭 ประเทศไทย
 
-Coming into Operation
+- 🇻🇳 Việt Nam
 
-1st January 1969
+- 🇵🇭 Philippines
 
-At the Court at Buckingham Palace, the 25th day of October 1968
+- 🇲🇾 Malaysia
 
-Present,
+- 🇬🇧 United Kingdom
 
-The Queen's Most Excellent Majesty in Council
+- 🇺🇸 United States
 
-Whereas the Bishop of Winchester has, in accordance with the Schedule to the Channel Islands (Church Legislation) Measure 1931, as amended by section 2 of the Channel Islands (Church Legislation) Measure 1931 (Amendment) Measure 1957, settled the Scheme set out in the Schedule to this Order for applying the Clergy Pensions (Amendment) Measure 1967 to the Channel Islands, and the procedure set out in the Schedule to the first-mentioned Measure has been followed:
+- 🇩🇪 Deutschland
 
-Now, therefore, Her Majesty, in pursuance of section 2 of the Channel Islands (Church Legislation) Measure 1931, as amended by section 1 of the Channel Islands (Church Legislation) Measure 1931 (Amendment) Measure 1957, and of section 49 of the Clergy Pensions Measure 1961, is pleased, by and with the advice of Her Privy Council, to order and direct as follows:—
+- 🇫🇷 France
 
-1. The Scheme set out in the Schedule to this Order is hereby confirmed.
+- 🇪🇺 European Union
 
-2. The Clergy Pensions (Amendment) Measure 1967 shall apply to the Channel Islands in accordance with the provisions of the said Scheme.
+Search ⌘ K
 
-3. This Order may be cited as the Clergy Pensions (Channel Islands) Order 1968 and shall come into operation on 1st January 1969.
+Official government sources · About the data · Browse by year & type
 
-W. G. Agnew
+Source S.I. 1968/1698
 
-### SCHEDULE
+Articles Click a number to jump; hover to preview the heading Tap a number to jump to that section
 
-“ A SCHEME
+1 2 3
 
-Prepared by the Bishop of Winchester in pursuance of the Channel Islands (Church Legislation) Measures 1931 and 1957 for applying the Clergy Pensions (Amendment) Measure 1967 to the Channel Islands.
+art 1 Open ↗
 
-PREAMBLE
+The Scheme set out in the Schedule to this Order is hereby confirmed.
 
-Whereas by section 6 of the Clergy Pensions (Amendment) Measure 1967 it is provided that the Measure shall be construed as one with the Clergy Pensions Measure 1961 and whereas by section 49 of that Measure it is provided that the Measure may be applied to the Channel Islands as defined in the Channel Islands (Church Legislation) Measures 1931 and 1957 in accordance with the provisions of those Measures:
+art 2 Open ↗
 
-And whereas the Bishop of Winchester has come to the conclusion that the Clergy Pensions (Amendment) Measure 1967 ought to be applied, with certain variations, to the Channel Islands and has in accordance with the provisions of paragraphs 1, 2 and 3 of the Schedule to the Channel Islands (Church Legislation) Measure 1931 prepared the following Scheme for that purpose:
+The Clergy Pensions (Amendment) Measure 1967 shall apply to the Channel Islands in accordance with the provisions of the said Scheme.
 
-SCHEME
+art 3 Open ↗
 
-The Clergy Pensions (Amendment) Measure 1967 shall apply to the Channel Islands subject to the following variations, that is to say;
+This Order may be cited as the Clergy Pensions (Channel Islands) Order 1968 and shall come into operation on 1st January 1969.
 
-In sub-section (5) of section 4 of the said Measure the words `by instrument under seal' shall be deleted and the words `the sanction of an order of the Charity Commissioners' shall be construed as including such sanction as may be required in similar circumstances by any custom or law which is or may hereafter become operative in the Channel Islands or either of them.
+### What to look at next
 
-Any reference in this Scheme to the Channel Islands or either of them shall have the same meaning as has such a reference in the Channel Islands (Church Legislation) Measure 1931. ”
+Browse all UK Legislation Every instrument by type and year, full text free to read section by section UK legislation UK Legislation by type and year Grouped by instrument type and year of enactment, so you can find others of the same kind Browse by type and year UK: what this database covers Which datasets are here, which official source they come from, and how current they are UK overview
 
-### EXPLANATORY NOTE
+DATA NOTES
 
-This Order applies the Clergy Pensions (Amendment) Measure 1967 to the Channel Islands in accordance with a Scheme prepared by the Bishop of Winchester.
+### About the data
+
+Sources ・ Cite this legislation
+
+#### This page
+
+The full text of the Clergy Pensions (Channel Islands) Order 1968 (S.I. 1968/1698) is reproduced on LawPlayer from legislation.gov.uk, with a separate page for each provision.
+
+#### Sources
+
+Contains public sector information licensed under the Open Government Licence v3.0 (legislation.gov.uk).
+
+Source View on legislation.gov.uk ›
+
+Data synced 4 July 2026
+
+Licence OGL-3 ›
+
+#### Cite this legislation
+
+Official citation S.I. 1968/1698
+
+The Clergy Pensions (Channel Islands) Order 1968 (legislation.gov.uk, OGL-3). Retrieved via LawPlayer, https://lawplayer.com/uk/act/uksi-1968-1698
+
+This text is synced from legislation.gov.uk. In case of any discrepancy, the official version prevails.
+
+#### About
+
+On LawPlayer, every provision of a UK Act or statutory instrument has its own page, linked to the full text and to its Parts; the same site also covers Taiwan's statutes, court judgments and company registration records, and the legislation of 13 other jurisdictions. UK legislation entry ›
