@@ -1,4 +1,4 @@
-# Health and Safety Fees Guernsey Law 1993
+# Health and Safety Fees Guernsey Law 1993 Consolidated text
 
 Consolidated text 
 ©  States of Guernsey  v.0002 1 
