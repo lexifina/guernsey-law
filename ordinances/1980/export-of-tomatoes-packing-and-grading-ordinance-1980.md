@@ -1,4 +1,4 @@
-# Export of Tomatoes (Packing and Grading) Ordinance, 1980
+# Export of Tomatoes Packing and Grading Ordinance 1980
 
 Consolidated text 
 © States of Guernsey 
