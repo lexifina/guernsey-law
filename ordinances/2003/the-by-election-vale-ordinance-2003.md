@@ -1,4 +1,4 @@
-# The By-election (Vale) Ordinance, 2003
+# By election Vale Ordinance 2003
 
 Printed by Guernsey Herald Ltd., Victoria Road, Guernsey. Price £1.50
 XII
