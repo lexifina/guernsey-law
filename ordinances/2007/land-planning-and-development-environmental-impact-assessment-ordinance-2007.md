@@ -1,4 +1,4 @@
-# Land Planning and Development (Environmental Impact Assessment) Ordinance, 2007
+# Land Planning and Development Environmental Impact Assessment Ordinance 2007
 
 Consolidated text 
 © States of Guernsey 
