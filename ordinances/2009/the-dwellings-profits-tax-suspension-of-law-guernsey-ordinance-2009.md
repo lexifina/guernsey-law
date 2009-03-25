@@ -1,4 +1,4 @@
-# The Dwellings Profits Tax (Suspension of Law) (Guernsey) Ordinance, 2009
+# Dwellings Profits Tax Suspension of Law Guernsey Ordinance 2009
 
 The Dwellings Profits Tax (Suspension of Law) 
 (Guernsey) Ordinance, 2009 
