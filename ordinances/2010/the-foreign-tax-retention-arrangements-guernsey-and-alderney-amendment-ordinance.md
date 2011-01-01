@@ -1,4 +1,4 @@
-# The Foreign Tax (Retention Arrangements) (Guernsey and Alderney) (Amendment) Ordinance, 2010
+# Foreign Tax Retention Arrangements Guernsey and Alderney Amendment Ordinance 2010
 
 © States of Guernsey 
  
