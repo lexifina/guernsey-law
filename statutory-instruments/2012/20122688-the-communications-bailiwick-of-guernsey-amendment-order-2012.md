@@ -1,147 +1,97 @@
 # 20122688 The Communications Bailiwick of Guernsey Amendment Order 2012
 
-From Wikimedia Commons, the free media repository
+- 🇹🇼 台灣
 
-Size of the above preview of this PDF file: 500 × 708 pixels . Other resolutions: 250 × 354 pixels | 960 × 1,359 pixels .
+- 🇯🇵 日本
 
-Go to page 1 2 next page → next page →
+- 🇰🇷 대한민국
 
-Original file (1,239 × 1,754 pixels, file size: 43 KB, MIME type: application/pdf , 2 pages)
+- 🇨🇳 中国
 
-File information
+- 🇭🇰 香港
 
-Structured data
+- 🇸🇬 Singapore
 
-### Captions
+- 🇹🇭 ประเทศไทย
 
-#### Captions
+- 🇻🇳 Việt Nam
 
-Add a one-line explanation of what this file represents
+- 🇵🇭 Philippines
 
-### Summary
+- 🇲🇾 Malaysia
 
-The Communications (Bailiwick of Guernsey) (Amendment) Order 2012 ( )
+- 🇬🇧 United Kingdom
 
-Title | The Communications (Bailiwick of Guernsey) (Amendment) Order 2012
+- 🇺🇸 United States
 
-The Communications (Bailiwick of Guernsey) (Amendment) Order 2012
+- 🇩🇪 Deutschland
 
-Description | English: This Order amends the Communications (Bailiwick of Guernsey) Order 2003 (S.I. 2003-3195) (the  “2003 Order”), by which the Office of Communications Act 2002 and the Communications Act 2003 (the  “2003 Act”) were extended, in part and with modifications, to the Bailiwick of Guernsey.
+- 🇫🇷 France
 
-English: This Order amends the Communications (Bailiwick of Guernsey) Order 2003 (S.I. 2003-3195) (the “2003 Order”), by which the Office of Communications Act 2002 and the Communications Act 2003 (the “2003 Act”) were extended, in part and with modifications, to the Bailiwick of Guernsey.
+- 🇪🇺 European Union
 
-Publication date | 12 November 2012
+Search ⌘ K
 
-Authority file | ISBN: 9780111530726
+Official government sources · About the data · Browse by year & type
 
-Source | http://www.legislation.gov.uk/id/uksi/2012/2688 PDF: http://www.legislation.gov.uk/uksi/2012/2688/made/data.pdf Queen's Printer Version: https://www.legislation.gov.uk/uksi/2012/2688/pdfs/uksi_20122688_en.pdf
+Source S.I. 2012/2688
 
-http://www.legislation.gov.uk/id/uksi/2012/2688
+Articles Click a number to jump; hover to preview the heading Tap a number to jump to that section
 
-- Queen's Printer Version: https://www.legislation.gov.uk/uksi/2012/2688/pdfs/uksi_20122688_en.pdf
+1 2 3
 
-Other versions | English: Version from legislation.gov.uk, which may incoporate revisions or ammendments. 中文： ​來自legislation.gov.uk的版本，其中可能包含修訂或修正。
+art 1 Citation and commencement Open ↗
 
-- English: Version from legislation.gov.uk, which may incoporate revisions or ammendments. 中文： ​來自legislation.gov.uk的版本，其中可能包含修訂或修正。
+This Order may be cited as the Communications (Bailiwick of Guernsey) (Amendment) Order 2012 and comes into force on 5th December 2012.
 
-English: Version from legislation.gov.uk, which may incoporate revisions or ammendments.
+art 2 Amendment of the Communications (Bailiwick of Guernsey) Order 2003 Open ↗
 
-中文： ​來自legislation.gov.uk的版本，其中可能包含修訂或修正。
+For paragraph 50 of Schedule 2 to the Communications (Bailiwick of Guernsey) Order 2003 (the “2003 Order”), substitute— (50) In section 262 (Community radio)— (a) in subsection (1)— (i) for “The Secretary of State may by order” substitute “Her Majesty may by Order in Council”; (ii) for “in an order under this section” substitute “in an Order in Council under this section”; and (iii) for “he considers” substitute “Her Majesty in Council considers”; (b) in subsection (2)— (i) for “The Secretary of State is not to make an order” substitute “An Order in Council shall not be made”; and (ii) for paragraph (b) substitute— (b) the appropriate authority of Guernsey considers that the provision of services of that description would confer significant benefits on the public or on the communities for which they would be provided. (c) in subsections (3) and (4), for “order” substitute “Order in Council”; and (d) for subsection (5) substitute— (5) In this section, “appropriate authority of Guernsey” means the Minister for the Home Department or such other person designated by the Minister.
 
-Subjects InfoField | ELECTRONIC COMMUNICATIONS; BROADCASTING
+art 3 Amendment of the Communications (Bailiwick of Guernsey) Order 2003 Open ↗
 
-InfoField
+For paragraph 87 of Schedule 2 to the 2003 Order, substitute— (87) In section 359 (Grants to providers)— (a) omit subsection (1); (b) in subsection (2), omit “also”; (c) in subsection (4), for the words “a licence mentioned in subsection (5)”, substitute “a licence under Part 1 of the 1990 Act, or under Part 1 of the 1996 Act, which is granted in accordance with any provision made by an order under section 244 of this Act”; and (d) omit subsections (5) and (6).
 
-### Licensing
+Related legislation
 
- | This file is licensed under the United Kingdom Open Government Licence v3.0 .
+Enabling legislation
 
-You are free to: copy, publish, distribute and transmit the Information; adapt the Information; exploit the Information commercially and non-commercially for example, by combining it with other Information, or by including it in your own product or application. You must, where you do any of the above: acknowledge the source of the Information in your product or application by including or linking to any attribution statement specified by the Information Provider(s) and, where possible, provide a link to this license; If the Information Provider does not provide a specific attribution statement, you must use the following: Contains public sector information licensed under the Open Government Licence v3.0. This license does NOT cover: personal data in the Information; Information that has not been accessed by way of publication or disclosure under information access legislation (including the Freedom of Information Acts for the UK and Scotland) by or with the consent of the Information Provider; departmental or public sector organization logos, crests and the Royal Arms except where they form an integral part of a document or dataset; military insignia; third party rights the Information Provider is not authorized to license; other intellectual property rights, including patents, trade marks, and design rights; and identity documents such as the British Passport. Consult this guide for full details. Note: Since 2010, almost all information owned by the UK Crown is offered for use and re-use under the Open Government Licence by authority of The Controller of His Majesty's Stationery Office. info See also: Meta for information on usage on Wikimedia wikis. Open Government License 3 OGL 3 http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3 true العربية ∙ Deutsch ∙ English ∙ British English ∙ français ∙ 日本語 ∙ 한국어 ∙ русский ∙ 中文 ∙ +/−
+- Made under Communications Act 2003
 
-- copy, publish, distribute and transmit the Information;
+Relations are derived from the official revision history and the text of the instruments; only high-confidence links held on LawPlayer are listed. Refer to the official gazette for the complete picture.
 
-- adapt the Information;
+### What to look at next
 
-- exploit the Information commercially and non-commercially for example, by combining it with other Information, or by including it in your own product or application.
+Browse all UK Legislation Every instrument by type and year, full text free to read section by section UK legislation UK Legislation by type and year Grouped by instrument type and year of enactment, so you can find others of the same kind Browse by type and year UK: what this database covers Which datasets are here, which official source they come from, and how current they are UK overview
 
-- acknowledge the source of the Information in your product or application by including or linking to any attribution statement specified by the Information Provider(s) and, where possible, provide a link to this license;
+DATA NOTES
 
-- If the Information Provider does not provide a specific attribution statement, you must use the following:
+### About the data
 
-- personal data in the Information;
+Sources ・ Cite this legislation
 
-- Information that has not been accessed by way of publication or disclosure under information access legislation (including the Freedom of Information Acts for the UK and Scotland) by or with the consent of the Information Provider;
+#### This page
 
-- departmental or public sector organization logos, crests and the Royal Arms except where they form an integral part of a document or dataset;
+The full text of the Communications (Bailiwick of Guernsey) (Amendment) Order 2012 (S.I. 2012/2688) is reproduced on LawPlayer from legislation.gov.uk, with a separate page for each provision.
 
-- military insignia;
+#### Sources
 
-- third party rights the Information Provider is not authorized to license;
+Contains public sector information licensed under the Open Government Licence v3.0 (legislation.gov.uk).
 
-- other intellectual property rights, including patents, trade marks, and design rights; and
+Source View on legislation.gov.uk ›
 
-- identity documents such as the British Passport.
+Data synced 4 July 2026
 
-See also: Meta for information on usage on Wikimedia wikis.
+Licence OGL-3 ›
 
-العربية ∙ Deutsch ∙ English ∙ British English ∙ français ∙ 日本語 ∙ 한국어 ∙ русский ∙ 中文 ∙ +/−
+#### Cite this legislation
 
-### File history
+Official citation S.I. 2012/2688
 
-Click on a date/time to view the file as it appeared at that time.
+The Communications (Bailiwick of Guernsey) (Amendment) Order 2012 (legislation.gov.uk, OGL-3). Retrieved via LawPlayer, https://lawplayer.com/uk/act/uksi-2012-2688
 
- | Date/Time | Thumbnail | Dimensions | User | Comment
+This text is synced from legislation.gov.uk. In case of any discrepancy, the official version prevails.
 
-current | 09:11, 6 November 2020 |  | 1,239 × 1,754, 2 pages (43 KB) | Fæ ( talk | contribs ) | UK legislation project#Queen's Printer Versions ( Category:United Kingdom Statutory Instruments ) # 24062
+#### About
 
-You cannot overwrite this file.
-
-### File usage on Commons
-
-The following page uses this file:
-
-- File:The Communications (Bailiwick of Guernsey) (Amendment) Order 2012 (UKSI 2012-2688 qp).pdf
-
-### Metadata
-
-This file contains additional information such as Exif metadata which may have been added by the digital camera, scanner, or software program used to create or digitize it. If the file has been modified from its original state, some details such as the timestamp may not fully reflect those of the original file. The timestamp is only as accurate as the clock in the camera, and it may be completely wrong.
-
-Short title | Microsoft Word - uksi_20122688_en.doc
-
-Author | GSEbryand01
-
-Software used | PScript5.dll Version 5.2.2
-
-Conversion program | Acrobat Distiller 8.1.0 (Windows)
-
-Encrypted | yes (print:yes copy:yes change:no addNotes:no algorithm:RC4)
-
-Page size | 595 x 842 pts (A4)
-
-Version of PDF format | 1.4
-
-### Structured data
-
-#### Items portrayed in this file
-
-##### depicts
-
-##### The Communications (Bailiwick of Guernsey) (Amendment) Order 2012
-
-Retrieved from " https://commons.wikimedia.org/w/index.php?title=File:The_Communications_(Bailiwick_of_Guernsey)_(Amendment)_Order_2012_(UKSI_2012-2688_qp).pdf&oldid=1023972281 "
-
-- United Kingdom Statutory Instruments 2012
-
-- Books without Wikidata item
-
-- OGL v3.0
-
-- Images uploaded by Fæ
-
-- Files with no machine-readable author
-
-Search
-
-File : The Communications (Bailiwick of Guernsey) (Amendment) Order 2012 (UKSI 2012-2688 qp).pdf
-
-Add topic
+LawPlayer is a privately run legal research website for reading UK legislation provision by provision, built for lawyers, in-house counsel and students who need to check the statutory text quickly. UK legislation entry ›
