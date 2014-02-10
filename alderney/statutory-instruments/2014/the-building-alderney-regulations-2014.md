@@ -116,9 +116,9 @@ ALDERNEY STATUTORY INSTRUMENT
  
 The Building (Alderney) Regulations, 2014 
  
-Made 30th January, 2014  
+Made , 2014  
 Coming into operation 10th February, 2014  
-Laid before the States 19th March, 2014 
+Laid before the States , 2014 
  
  THE BUILDING AND DEVELOPMENT CONTROL  COMMITTEE, in 
 exercise of the powers conferred upon it by section s 39 and 75  of the Building and 
@@ -147,7 +147,7 @@ Alderney Ordinance No. III of 2007  and the Building and Development Control
  
  5 
  
-"authorised officer"  means any person authorised in writing  by the 
+"authorised officer"  means any person authorised in writing by the 
 Committee under section 41 of the Law, 
  
 "basement" means a storey of which the floor is at any point more 
@@ -267,7 +267,7 @@ keeping, sorting papers, filing, typing, duplicating, machine calculating,
 drawing and the editorial preparation of matter for publication), handling 
 money or telephone operating, 
  
-"plans" includes drawings of any other description and spec ifications 
+"plans" includes drawings of any other description and specifications 
 or other information in any form, 
  
 "public building" means a building consisting of or containing – 
@@ -286,7 +286,7 @@ private house to which members of the public are occasionally admitted,
  
  9 
  
-"relevant requirement", except in regulation 18, means in relation to 
+"relevant requirement", except in regulation 18,  means in relation to 
 buildings or building work of any description, any provision of Schedule 1 
 which imposes requirements in respect of , or which relates or applies to , 
 buildings or building work of that description, 
@@ -296,7 +296,7 @@ which is laid out or constructed to provide access or improved access -
  
 (a) to two or more dwelling-houses, or 
  
-(b) to any building where that path or way is constructed 
+(b) to any building where that path or w ay is constructed 
 as part of the same development project as that 
 building, 
  
@@ -324,7 +324,7 @@ Ordinance No. II of 1997.
 connected with the premises in which that 
 person sleeps, 
  
-(ii) accommodated in a private dwelling in respect 
+(ii) accommodated in a priv ate dwelling in respect 
 of an occupation directly concerned with the 
 care of a sick or mentally affected person living 
 in that dwelling, or 
@@ -332,7 +332,7 @@ in that dwelling, or
 (iii) under the age of 18 years in full time educatio n 
 living in a private dwelling, 
  
-provided that the room is not part of a cluster group of 
+provided that the room is not  part of a cluster group of 
 such rooms,  
  
 "sanitary convenience" means a water closet, toilet or urinal, 
@@ -357,7 +357,7 @@ Recueil d'Ordonnances Tome XVI, p. 495.
  
  11 
  
-(a) used for the sale to members of the public of food or 
+(a) used for the sale  to members of the public of food or 
 drink for consumption on or off the premises, 
  
 (b) used for retail sales by auction to members of the 
@@ -369,7 +369,7 @@ any item to, members of the public, and
 (d) where members of the public may take goods for repair 
 or other treatment, 
  
-"subordinate l egislation" means any regulation, rule, order, rule of 
+"subordinate legislation " means any regulation, rule, order, rule of 
 court, resolution, scheme, byelaw or other instrument made under any 
 enactment and having legislative effect, 
  
@@ -399,10 +399,10 @@ building or of that part of the building,
 (b) the re-erection or reconstruction of any frame building 
 or part of a frame building when that building or part of 
 a building has been so far pulled down, or burnt d own, 
-as to leave only the frame work of the lowest storey of 
+as to leave only the frame work of the lowest storey o f 
 the building or of that part of the building, 
  
-(c) the roofing o ver of any open space between walls or 
+(c) the roofing over of any open space between walls or 
 buildings, or 
  
 (d) the erection or construction of - 
@@ -417,7 +417,7 @@ connection with a building,
  
 and related expressions are construed accordingly. 
  
-  (3) An alteration is material for the purposes of these Regulations 
+  (3) An alteration is material for the purpose s of these Regulations 
 if the work, or any part of it, would at any stage result – 
  
 (a) in a building or controlled service or fitting not 
@@ -428,7 +428,7 @@ complying with a relevant requirement where
  13 
 previously it did, 
  
-(b) in a building or controlled service or fitting complying 
+(b) in a building or controlled service or fitting co mplying 
 with a relevant requirement less satisfactorily than it 
 did before work commenced, or 
  
@@ -443,7 +443,7 @@ relation to compliance with that requirement.
 complied with by a building, service or fitting, or 
  
 (b) a building, service or fitting would be more 
-unsatisfactory as respects compliance with such a 
+unsatisfactory as res pects compliance with such a 
 requirement than it was before work commenced, 
  
 regard must be had to the use to which it is intended that the building, or the building 
@@ -452,7 +452,7 @@ has been carried out or the use has been materially changed.
  
   (5) For the purpose of any provision of these Regulations which 
 requires that  notice be given to the Committee, no account shall be taken in 
-calculating the period by or within which notice must be given  (however expressed) 
+calculating the period by or within which notice must be given (however expressed) 
 of - 
  
 (a) a Saturday, Sunday, Christmas Day or Good Friday, or 
@@ -484,7 +484,7 @@ any provision of these Regulations, the Committee may –
 (a) issue any document or part of a document (whether or 
 not prepared by the Committee), or 
  
-(b) approve any document or part of a document issued or 
+(b) approve any document or part of a docum ent issued or 
 proposed to be issued otherwise than by the Committee, 
  
 ____________________________________________________________________ 
@@ -506,7 +506,7 @@ Committee under paragraph (1) is to be known as an Approved Document.
 is a reference thereto as from time to time amended or rescinded under paragraph (4) 
 or (5). 
  
-  (4) The Committee may amend an Approved Document  or any 
+  (4) The Committee may amend an Approved Document or any 
 part thereof – 
  
 (a) by issuing a revision of it, or 
@@ -542,7 +542,7 @@ Contravention of Approved Documents.
  4. (1) A contravention by a person of an Approved Document  does 
 not of itself render that person liable to any civil or criminal proceedings; but if in any 
 civil or criminal proceedings it is alleged that a person has contravened a provision of 
-these Regulations in relation to which an Approved Document  has been issued or 
+these Regulations in relati on to which an Approved Document  has been issued or 
 approved under regulation 3 – 
  
 (a) a contravention of the Approved Document  may be 
@@ -581,7 +581,7 @@ Meaning of building work.
 (b) the provision or extension of a controlled service or 
 fitting in or in connection with a building, 
  
-(c) the material alteration of a building, or a controlled 
+(c) the material alteration of a building, or a co ntrolled 
 service or fitting, as defined in regulation 2(3), 
  
 (d) work required to be carried out by regulation 8 
@@ -589,12 +589,12 @@ service or fitting, as defined in regulation 2(3),
  
 (e) the construction or extension of a road, 
  
-(f) the insertion of insulating material into the cavity wall 
+(f) the insertion of insulating material into  the cavity wall 
 of a building, 
  
 (g) work involving the underpinning of a building,  
  
-(h) work required to be carried out b y regulation 10 
+(h) work required to be carried out by regulation 10 
 (requirements relating to demolition), 
  
 
@@ -621,10 +621,10 @@ failure to comply with any other such requirement.
 (a) building work is of a kind described in regulation 5(i) 
 or (j), and 
  
-(b) the carrying out of that building work does not 
+(b) the carr ying out of that building work does not 
 constitute a material alteration, 
  
-that building work need only comply with the ap plicable requirements of Part L of 
+that building work need only comply with the applicable requirements of Part L of 
 Schedule 1 as set out in regulations 21 and 22. 
  
   (3) Building work must be carried out so that  after it has been 
@@ -637,7 +637,7 @@ completed –
 (a) any building which is extended or to which a material 
 alteration is made, 
  
-(b) any buildi ng in, or in connection with, which a 
+(b) any building in, or in connection with, which a 
 controlled service or fitting is provided, extended or 
 materially altered, and 
  
@@ -656,7 +656,7 @@ where previously it was not,
  
 (b) the building contains a flat, where previously it did not, 
  
-(c) the building is used as an insti tution, where previously 
+(c) the building is used as an institution, where previously 
 it was not, 
  
 (d) the building is a public building, where previously it 
@@ -669,7 +669,7 @@ Schedule 2, where previously it was,
  
  
  20 
-(f) the building contains rooms for residential purposes, 
+(f) the building contains rooms for residential purposes , 
 where previously it did not, 
  
 (g) the building contains an office, where previously it did 
@@ -697,8 +697,8 @@ standing,
  
 where previously it was not, 
  
-(l) the building, which contains at least one room for 
-residential purposes, contains a grea ter or lesser 
+(l) the building, which contains at le ast one room for 
+residential purposes, contains a greater or lesser 
 number of such rooms than it did previously, or 
 
  
@@ -758,7 +758,7 @@ regulation 7(b), paragraph A3,
 regulation 7(d), where the public building consists of 
 or contains a school, paragraph E4, and 
  
-(j) in the cas e of a material change of use described in 
+(j) in the case of a material change of use described in 
 regulation 7(a) or (b), paragraphs G2 and G3(4). 
  
   (2) Where there is a material change of use of part only of a 
@@ -774,12 +774,12 @@ any building so that –
  
  
  23 
-(a) the site of the building is at a level with,  or below the 
+(a) the site of the building is at a level with, or below the 
 level of, the finished surface of the ground adjacent to it 
 where previously it was not, or 
  
 (b) any part of the building or any adjoining building is 
-external to the building or exposed where previously it 
+external to the building or exposed where previousl y it 
 was not. 
  
 Requirements relating to demolition. 
@@ -793,7 +793,7 @@ out in subparagraphs (a) and (c) of regulation 15(4), is
 given to the Committee not less than 48 hours before 
 demolition is commenced, and 
  
-(b) in a ca se where work is required to be executed under 
+(b) in a case where work is required to be executed under 
 paragraph (2) – 
  
 (i) full plans in respect of the work have been 
@@ -852,12 +852,12 @@ to the controlled work, such conditions as it
 considers appropriate. 
  
   (2) If, in the case of any work in respect of which plans ought, 
-under these Regulations, to have been deposited with the Committee but have not 
+under these Regulations, to have been deposited with the Committee but have no t 
 been so deposited, the work appears to the Committee to include or consist of 
 controlled work, the Committee, without prejudice to the taking of proceedings in 
 respect of any contravention of these Regulations, may – 
  
-(a) fix a period on the expiration of wh ich the relevant 
+(a) fix a period on the expiration o f which the relevant 
 building or part of such building must be removed, and 
  
 (b) impose any conditions that might have been imposed 
@@ -2461,7 +2461,7 @@ the building,
 (i) from hot water pipes and hot air ducts used for 
 space heating, and 
  
-(ii) from hot water vessels and hot water service  
+(ii) from hot water vessels and hot water service 
 pipes, 
  
 (c) providing space heating and hot water systems which 
@@ -2474,7 +2474,7 @@ mechanical ventilation systems are installed, so that no
 more energy needs to be used than is reasonable in the 
 circumstances, 
  
-(f) limiting the heat gains by chilled water and refrigerant 
+(f) limiting the heat gains by chilled water and refrigeran t 
 vessels and pipes and air ducts that serve air 
 conditioning systems, 
  
@@ -2483,7 +2483,7 @@ and
  
 (h) providing sufficient information with the relevant 
 services so that the building can be operated and 
-maintained in such a manner as to use no more energy 
+maintained in s uch a manner as to use no more energy 
 than is reasonable in the circumstances. 
  
 
@@ -2516,7 +2516,7 @@ Access to extensions to buildings other than dwellings.
  M2. (1) Suitable independent access must be provided to extensions of 
 buildings, other than dwellings, where reasonably practicable. 
  
-  (2) In this pa ragraph, "independent access" means, in relation to 
+  (2) In this paragraph, "independent access" means, in relation to 
 a part of a building (including any extension to that building), a route of access to that 
 part which does not require the user to pass through any other part of the building. 
  
@@ -2537,11 +2537,11 @@ either the entrance storey or principal storey.
  
   (2) In this paragraph - 
  
-"entrance storey"  means the storey which contains the 
+"entrance s torey" means the storey which contains the 
 principal entrance to the dwelling, and  
  
 "principal storey"  means the storey nearest to the entrance 
-storey which contains a habitable room, or if there are two s uch 
+storey which contains a habitable room, or if there are two such 
 storeys equally near, either such storey. 
  
 Limits on application of Part M and of requirements M2 and M3. 
@@ -2549,8 +2549,8 @@ The requirements of this Part do not apply to –
  
 (a) an extension or material alteration of a dwelling, or 
  
-(b) any part of a building which is us ed solely to enable the 
-building or any service or fitting in the building to be 
+(b) any part of a building which is used solely to enable the 
+building or any service or  fitting in the building to be 
 inspected, repaired or maintained. 
  
 Requirement M2 does not apply where suitable access to the extension is provided 
@@ -2560,7 +2560,7 @@ through the building that is extended.
  
  
  75 
-Requirement M3 doe s not apply where there is reasonable provision for sanitary 
+Requirement M3 does not apply where there is reasonable provision fo r sanitary 
 conveniences elsewhere in the building  such that people occupied in, or otherwise 
 having occasion to enter , the extension can gain access to and use those sanitary 
 conveniences. 
@@ -2825,7 +2825,7 @@ either such a system.
 In relation to bu ilding work falling within  1(a) or (b), a  
 person, or an employee of a person, who is a member of 
 a class of persons approved for the time being for the 
-purposes of section 3(3) of the Health and Safety (Gas) 
+purposes of s ection 3(3) of the Health and Safety (Gas) 
 (Guernsey) Ordinance, 2006l. 
  
  
@@ -2836,7 +2836,7 @@ registered under -
 Oil Firing Technical Association 
 Limited, 
  
-(b) the Registration Scheme for Companies 
+(b) the Registration  Scheme for Companies 
 and Engineers involved in the 
 Installation and Maintenance of 
 Domestic Solid Fuel Fired Equipment by 
@@ -2867,7 +2867,7 @@ storage of fuel oil, or
 water service system 
 connected to a heat 
 producing oil -fired 
-combustion applian ce or 
+combustion appliance or 
 the installation of controls 
 associated with either such 
 a system. 
@@ -2891,7 +2891,7 @@ by NAPIT Registration Limited,
  
 in respect of that type of building work. 
  
-3. The installation of a hot wa ter 
+3. The installation of a hot water 
 storage vessel which does not 
 incorporate a vent pipe to the 
 atmosphere. 
