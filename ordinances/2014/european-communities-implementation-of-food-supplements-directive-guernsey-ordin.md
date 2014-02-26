@@ -1,4 +1,4 @@
-# European Communities Implementation of Food Supplements Directive Guernsey Ordinance 2014 Consolidated text
+# European Communities Implementation of Food Supplements Directive Guernsey Ordinance 2014
 
 BILLET D’ÉTAT No. III, 2014 
  
