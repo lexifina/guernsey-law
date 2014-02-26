@@ -1,4 +1,4 @@
-# European Communities Implementation of Council Regulation on Nutrition and Health Claims Guernsey Ordinance 2014
+# European Communities Implementation of Council Regulation on Nutrition and Health Claims Guernsey Ordinance 2014 Consolidated text
 
 BILLET D’ÉTAT No. III, 2014 
  
