@@ -36,7 +36,7 @@ Search
 
 Advanced Search
 
-## The Wireless Telegraphy (Exemption and Amendment) (Amendment) Regulations 2014 (revoked)
+## The Wireless Telegraphy (Exemption and Amendment) (Amendment) Regulations 2014
 
 ### You are here:
 
@@ -68,12 +68,6 @@ Advanced Search
 
 - Original (As made)
 
-### Advanced Features
-
-- Show Geographical Extent (e.g. E ngland, W ales, S cotland and N orthern I reland)
-
-- Show Timeline of Changes
-
 ### Opening Options
 
 - Open whole Instrument
@@ -84,21 +78,9 @@ Advanced Search
 
 View more
 
-### Changes over time for: The Wireless Telegraphy (Exemption and Amendment) (Amendment) Regulations 2014 (revoked)
+### Status:
 
-#### Alternative versions:
-
-- 27/06/2014 - Amendment
-
-- 12/05/2021 - Amendment
-
-### Changes to legislation:
-
-There are currently no known outstanding effects for The Wireless Telegraphy (Exemption and Amendment) (Amendment) Regulations 2014 (revoked).
-
-#### Changes to Legislation
-
-Revised legislation carried on this site may not be fully up to date. At the current time any known changes or effects made by subsequent legislation have been applied to the text of the legislation you are viewing by the editorial team. Please see ‘Frequently Asked Questions’ for details regarding the timescales for which new effects are identified and recorded on this site.
+This is the original version (as it was originally made).
 
 Statutory Instruments
 
@@ -106,7 +88,7 @@ Statutory Instruments
 
 Electronic Communications
 
-## The Wireless Telegraphy (Exemption and Amendment) (Amendment) Regulations 2014 (revoked) F1
+## The Wireless Telegraphy (Exemption and Amendment) (Amendment) Regulations 2014
 
 Made
 
@@ -116,11 +98,63 @@ Coming into force
 
 27th June 2014
 
-F1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+The Office of Communications (“OFCOM”), in exercise of the powers conferred by section 8(3) of the Wireless Telegraphy Act 2006( 1 ) (“the Act”), make the following Regulations.
 
-Textual Amendments
+Before making these Regulations OFCOM have given notice of their proposal to do so in accordance with section 122(4)(a) of the Act, published notice of their proposal in accordance with section 122(4)(b) of the Act and have considered the representations made to them before the time specified in that notice in accordance with section 122(4)(c) of the Act.
 
-F1 Regulations revoked (12.5.2021) by The Wireless Telegraphy (Exemption) Regulations 2021 (S.I. 2021/493) , reg. 1 , Sch.
+### Citation and commencement
+
+1. These Regulations may be cited as the Wireless Telegraphy (Exemption and Amendment) (Amendment) Regulations 2014 and shall come into force on 27th June 2014.
+
+### Amendment of the Wireless Telegraphy (Exemption and Amendment) Regulations 2010
+
+2. —(1) The Wireless Telegraphy (Exemption and Amendment) Regulations 2010( 2 ) are amended in accordance with the following paragraphs of this regulation.
+
+(2) In regulation 5 (short range devices), for ““IR 2030 – UK Interface Requirements 2030 Licence Exempt Short Range Devices”, published by OFCOM in June 2013”, substitute ““IR 2030 – UK Interface Requirements 2030 Licence Exempt Short Range Devices”, published by OFCOM in June 2014”.
+
+(3) After regulation 8, insert—
+
+#### “ “ 9. Earth stations on mobile platforms
+
+The use of wireless telegraphy apparatus complying with the publication “IR 2093 – UK Interface Requirement 2093 Earth Stations on Mobile Platforms (ESOMPs)” published by Ofcom in February 2014, is exempt from the provisions of section 8(1) of the Act, if—
+
+(a) it does not cause or contribute to any undue interference to any wireless telegraphy;
+
+(b) it is not used on board an aircraft and use is not otherwise airborne;
+
+(c) it is not used on board a ship.
+
+#### “ 10. Citizens’ Band Radio Equipment
+
+The use of wireless telegraphy apparatus complying with the publication “IR 2027.2 – UK Radio Interface Requirement 2027.2 for AM/SSB and DSB use in the Citizens’ Band Radio Service” published by Ofcom in June 2014, is exempt from the provisions of section 8(1) of the Act, if it does not cause or contribute to any undue interference to any wireless telegraphy. ” .
+
+Philip Marnick
+
+Group Director of Spectrum Policy Group
+
+For and by the authority of the Office of Communications
+
+6th June 2014
+
+### EXPLANATORY NOTE
+
+(This note is not part of the Regulations)
+
+These Regulations amend regulation 5 of the Wireless Telegraphy (Exemption and Amendment) Regulations 2010 ( S.I. 2010/2512 ) (the “2010 Regulations”), which exempts short range devices, to refer to an updated interface requirement (IR 2030). This interface requirement has been amended to reflect Commission Decision 2013/752/EU amending Decision 2006/771/EC on harmonisation of the radio spectrum for use by short-range devices (OJ No L 334, 13.12.2013, p.17). It has also been amended to extend the exemption to short range devices in the 870-876 MHz and 915-921 MHz frequency bands.
+
+Regulation 2(3) also amends the 2010 Regulations by inserting regulation 9, which creates a new exemption for land-based earth stations on mobile platforms complying with the relevant interface requirement, and regulation 10, which creates a new exemption for Citizens’ Band radio equipment.
+
+Interface requirements are published by OFCOM in accordance with Article 4.1 of Directive 1999/5/EC of the European Parliament and of the Council on Radio Equipment and Telecommunications Terminal Equipment and the mutual recognition of their conformity (OJ No L 91, 7.4.1999, p10). Copies of interface requirements referred to in these Regulations may be obtained from OFCOM at Riverside House, 2a Southwark Bridge Road, London SE1 9HA and are available on the OFCOM website at http://www.ofcom.org.uk .
+
+A full regulatory impact assessment of the effect that these Regulations will have on costs to business is available to the public from OFCOM’s website at http://www.ofcom.org.uk or from the OFCOM library at Riverside House, 2a Southwark Bridge Road, London SE1 9HA (Tel: 020 7981 3000). Copies of this assessment have also been placed in the library of the House of Commons.
+
+( 1 )
+
+2006 c. 36
+
+( 2 )
+
+S.I. 2010/2512 , amended by S.I. 2011/3035 and S.I. 2013/1253
 
 - Previous
 
@@ -131,6 +165,12 @@ Back to top
 ### Options/Help
 
 #### Print Options
+
+- Official printed copies Order a copy of this legislation buy now
+
+##### Official printed copies
+
+- Order a copy of this legislation buy now
 
 - Print The Whole Instrument PDF The Whole Instrument Web page The Whole Instrument
 
@@ -145,12 +185,6 @@ Back to top
 Latest Available (revised): The latest available updated version of the legislation incorporating changes made by subsequent legislation and applied by our editorial team. Changes we have not yet applied to the text, can be found in the ‘Changes to Legislation’ area.
 
 Original (As Enacted or Made): The original version of the legislation as it stood when it was enacted or made. No changes have been applied to the text.
-
-#### See additional information alongside the content
-
-Geographical Extent: Indicates the geographical area that this provision applies to. For further information see ‘Frequently Asked Questions’.
-
-Show Timeline of Changes: See how this legislation has or could change over time. Turning this feature on will show extra navigation options to go to these specific points in time. Return to the latest available version by using the controls above in the What Version box.
 
 #### Opening Options
 
@@ -183,10 +217,6 @@ Impact Assessments generally accompany all UK Government interventions of a regu
 - How and to what extent new policies may impact on them; and,
 
 - The estimated costs and benefits of proposed measures.
-
-#### Timeline of Changes
-
-This timeline shows the different points in time where a change occurred. The dates will coincide with the earliest date on which the change (e.g an insertion, a repeal or a substitution) that was applied came into force. The first date in the timeline will usually be the earliest date when the provision came into force. In some cases the first date is 01/02/1991 (or for Northern Ireland legislation 01/01/2006). This date is our basedate. No versions before this date are available. For further information see the Editorial Practice Guide and Glossary under Help.
 
 #### More Resources
 
