@@ -1,245 +1,62 @@
 # 2015216 The Copyright and Performances Application to Other Countries Amendment Order 2015
 
-- Skip to main content
-
-- Skip to navigation
-
-### legislation.gov.uk
-
-- Cymraeg
-
-- Home
-
-- Explore our collections
-
-- Research tools
-
-- Help and guidance
-
-- What's new
-
-- About us
-
-- Search Legislation
-
-### Search Legislation
-
-Title: (or keywords in the title)
-
-Year:
-
-Number:
-
-Type: All UK Legislation (excluding originating from the EU) -------------------------------------------- All Legislation (including originating from EU) -------------------------------------------- All Legislation originating from the EU that is amended by the UK -------------------------------------------- All Primary Legislation UK Public General Acts UK Local Acts UK Private and Personal Acts Acts of the Scottish Parliament Acts of Senedd Cymru Acts of the National Assembly for Wales Measures of the National Assembly for Wales Church Measures Acts of the Northern Ireland Assembly Acts of the Old Scottish Parliament Acts of the English Parliament Acts of the Old Irish Parliament Acts of the Parliament of Great Britain Local Acts of the Parliament of Great Britain Private and Personal Acts of the Parliament of Great Britain Northern Ireland Orders in Council Measures of the Northern Ireland Assembly Acts of the Northern Ireland Parliament -------------------------------------------- All Secondary Legislation UK Statutory Instruments Welsh Statutory Instruments Scottish Statutory Instruments Northern Ireland Statutory Rules Church Instruments UK Ministerial Directions UK Ministerial Orders UK Statutory Rules and Orders Northern Ireland Statutory Rules and Orders -------------------------------------------- All Legislation originating from the EU Regulations originating from the EU Regulations originating from the EU that are amended by the UK Decisions originating from the EU Decisions originating from the EU that are amended by the UK Directives originating from the EU European Union Treaties -------------------------------------------- All Draft Legislation UK Draft Statutory Instruments Scottish Draft Statutory Instruments Northern Ireland Draft Statutory Rules -------------------------------------------- All Impact Assessments UK Impact Assessments
-
-Search
-
-Advanced Search
-
-## The Copyright and Performances (Application to Other Countries) (Amendment) Order 2015 (revoked)
-
-### You are here:
-
-- UK Statutory Instruments
-
-- 2015 No. 216
-
-- Whole Instrument
-
-- Table of Contents
-
-- Content
-
-- Explanatory Memorandum
-
-- More Resources
-
-- Previous
-
-- Next
-
-- Plain View
-
-- Print Options
-
-### What Version
-
-- Latest available (Revised)
-
-- Original (As made)
-
-### Advanced Features
-
-- Show Geographical Extent (e.g. E ngland, W ales, S cotland and N orthern I reland)
-
-- Show Timeline of Changes
-
-### Opening Options
-
-- Open whole Instrument
-
-### More Resources
-
-- Original: King's Printer Version
-
-View more
-
-### Changes over time for: The Copyright and Performances (Application to Other Countries) (Amendment) Order 2015 (revoked)
-
-#### Alternative versions:
-
-- 06/04/2015 - Amendment
-
-- 06/04/2017 - Amendment
-
-### Changes to legislation:
-
-There are currently no known outstanding effects for The Copyright and Performances (Application to Other Countries) (Amendment) Order 2015 (revoked).
-
-#### Changes to Legislation
-
-Revised legislation carried on this site may not be fully up to date. At the current time any known changes or effects made by subsequent legislation have been applied to the text of the legislation you are viewing by the editorial team. Please see ‘Frequently Asked Questions’ for details regarding the timescales for which new effects are identified and recorded on this site.
-
-Statutory Instruments
-
-## 2015 No. 216
-
-Copyright
-
-Rights In Performances
-
-## The Copyright and Performances (Application to Other Countries) (Amendment) Order 2015 (revoked)
-
-Made
-
-11th February 2015
-
-Laid before Parliament
-
-18th February 2015
-
-Coming into force
-
-6th April 2015
-
+Status: This is the original version (as it was originally made). This
+item of legislation is currently only available in its original format.
+STATUTORY INSTRUMENTS
+2015 No. 216
+COPYRIGHT
+RIGHTS IN PERFORMANCES
+The Copyright and Performances (Application
+to Other Countries) (Amendment) Order 2015
+Made       -      -      -      - 11th February 2015
+Laid before Parliament 18th February 2015
+Coming into force       -      - 6th April 2015
 At the Court at Buckingham Palace, the 11th day of February 2015
-
 Present,
-
 The Queen’s Most Excellent Majesty in Council
+Her Majesty is satisfied, to the extent this Order relates to a country that is not a Convention country
+nor another member State of the European Union, that provision has been made or will be made
+under the law of that country giving adequate protection to owners of copyright in respect of works
+under Part 1 of the Copyright, Designs and Patents Act 1988(1) and to the owners of rights in British
+performances(2).
+Accordingly Her Majesty, by and with the advice of Her Privy Council, in exercise of the powers
+conferred upon Her by sections 159 and 208 of the Copyright, Designs and Patents Act 1988 (3),
+makes the following Order:
+Citation and commencement
+1. This Order may be cited as the Copyright and Performances (Application to Other Countries)
+(Amendment) Order 2015 and comes into force on 6th April 2015.
+(1) 1988 c.48.
+(2) See sections 159(4) and 208(2) and (3) of that Act for the meanings of “Convention country” and “British performances”
+under those sections.
+(3) Section 159 was amended by regulation 2(2) of, and Schedule 2 to, the Copyright and Related Rights Regulations 2003
+S.I.2003/2498. A new section 159 is prospectively substituted by section 22 of the Intellectual Property Act 2014 (c.18) but
+no day for the coming into force of section 22 has been appointed.
 
-F1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Document Generated: 2017-09-24
+Status: This is the original version (as it was originally made). This
+item of legislation is currently only available in its original format.
+Amendment of the Copyright and Performances (Application to Other Countries) Order
+2013
+2.—(1)  The Copyright and Performances (Application to Other Countries) Order 2013 (4) is
+amended as follows.
+(2)  In the Schedule to the 2013 Order after the entry relating to Guatemala insert—
+“ Guernsey, the
+Bailiwick of
+Applies (+) Applies (X) Applies Designated”
+Richard Tilbrook
+Clerk of the Privy Council
+(4) S.I. 2013/536.
+2
 
-Textual Amendments
-
-F1 Order revoked (6.4.2017) by The Copyright and Performances (Application to Other Countries) Order 2016 (S.I. 2016/1219) , art. 1(3) (with art. 13 )
-
-- Previous
-
-- Next
-
-Back to top
-
-### Options/Help
-
-#### Print Options
-
-- Print The Whole Instrument PDF The Whole Instrument Web page The Whole Instrument
-
-##### Print The Whole Instrument
-
-- PDF The Whole Instrument
-
-- Web page The Whole Instrument
-
-#### Legislation is available in different versions:
-
-Latest Available (revised): The latest available updated version of the legislation incorporating changes made by subsequent legislation and applied by our editorial team. Changes we have not yet applied to the text, can be found in the ‘Changes to Legislation’ area.
-
-Original (As Enacted or Made): The original version of the legislation as it stood when it was enacted or made. No changes have been applied to the text.
-
-#### See additional information alongside the content
-
-Geographical Extent: Indicates the geographical area that this provision applies to. For further information see ‘Frequently Asked Questions’.
-
-Show Timeline of Changes: See how this legislation has or could change over time. Turning this feature on will show extra navigation options to go to these specific points in time. Return to the latest available version by using the controls above in the What Version box.
-
-#### Opening Options
-
-Different options to open legislation in order to view more content on screen at once
-
-#### Explanatory Memorandum
-
-Explanatory Memorandum sets out a brief statement of the purpose of a Statutory Instrument and provides information about its policy objective and policy implications. They aim to make the Statutory Instrument accessible to readers who are not legally qualified and accompany any Statutory Instrument or Draft Statutory Instrument laid before Parliament from June 2004 onwards.
-
-#### More Resources
-
-Access essential accompanying documents and information for this legislation item from this tab. Dependent on the legislation item being viewed this may include:
-
-- the original print PDF of the as enacted version that was used for the print copy
-
-- lists of changes made by and/or affecting this legislation item
-
-- confers power and blanket amendment details
-
-- all formats of all associated documents
-
-- correction slips
-
-- links to related legislation and further information resources
-
-#### Timeline of Changes
-
-This timeline shows the different points in time where a change occurred. The dates will coincide with the earliest date on which the change (e.g an insertion, a repeal or a substitution) that was applied came into force. The first date in the timeline will usually be the earliest date when the provision came into force. In some cases the first date is 01/02/1991 (or for Northern Ireland legislation 01/01/2006). This date is our basedate. No versions before this date are available. For further information see the Editorial Practice Guide and Glossary under Help.
-
-#### More Resources
-
-Use this menu to access essential accompanying documents and information for this legislation item. Dependent on the legislation item being viewed this may include:
-
-- the original print PDF of the as made version that was used for the print copy
-
-- correction slips
-
-Click 'View More' or select 'More Resources' tab for additional information including:
-
-- lists of changes made by and/or affecting this legislation item
-
-- confers power and blanket amendment details
-
-- all formats of all associated documents
-
-- links to related legislation and further information resources
-
-The data on this page is available in the alternative data formats listed: HTML5 alternative version HTML snippet alternative version PDF alternative version XML alternative version Akoma Ntoso alternative version HTML RDFa alternative version RDF/XML alternative version
-
-- HTML5 alternative version
-
-- HTML snippet alternative version
-
-- PDF alternative version
-
-- XML alternative version
-
-- Akoma Ntoso alternative version
-
-- HTML RDFa alternative version
-
-- RDF/XML alternative version
-
-- Help
-
-- About us
-
-- Site map
-
-- Accessibility
-
-- Contact us
-
-- Privacy notice
-
-- Cookies
-
-- Fair use policy
-
-All content is available under the Open Government Licence v3.0 except where otherwise stated . This site additionally contains content derived from EUR-Lex, reused under the terms of the Commission Decision 2011/833/EU on the reuse of documents from the EU institutions. For more information see the EUR-Lex public statement on re-use .
+Document Generated: 2017-09-24
+Status: This is the original version (as it was originally made). This
+item of legislation is currently only available in its original format.
+EXPLANATORY NOTE
+(This note is not part of the Order)
+This Order amends the Copyright and Performances (Application to Other Countries) Order 2013.
+An entry is inserted into the Schedule to the 2013 Order relating to Guernsey. This ensures
+protection for Guernsey copyright works and performances in the United Kingdom.
+No impact assessment has been prepared in relation to this instrument as no impact on the private
+and voluntary sectors is foreseen. An explanatory memorandum is available alongside the instrument
+on www.legislation.gov.uk.
+3
