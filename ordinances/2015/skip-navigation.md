@@ -58,35 +58,35 @@ Search site Search
 
 - Administration
 
-- Bailiff's Disaster Relief Fund
+- Gift To Mrs. Lynda Walker
 
-## Bailiff's Disaster Relief Fund
+## Gift To Mrs. Lynda Walker
 
-#### Donations for the Nepal Earthquake Appeal through the Bailiff's Disaster Relief Fund
+#### Gift to Mrs. Lynda Walker from the People of the Bailiwick of Guernsey
 
-27th April 2015
+06th October 2015
 
 ##### Press statement from the Bailiff
 
-Nobody could fail to have been touched by the misery resulting from the earthquake which has devastated large parts of the Republic of Nepal and neighbouring countries. At this time, the death toll has reached over 3,700 and more than 6,500 have been injured. The chance that people may be recovered alive from wrecked buildings is becoming increasingly remote. Over the weekend the full extent of the disaster has been unfolding. The earthquake, which reached 7.8 magnitude, is estimated to have rendered tens of thousands of Nepalese homeless. The heartfelt sympathy of our community is clearly with the families of the bereaved, with those who have suffered injury and with the people of the Nepal. As we approach the 70th anniversary of our Liberation, we remember with gratitude the Red Cross parcels that were sent to these islands in our hour of need. This is a chance for islanders to help another community in need. We have special links with the Gurkhas who attend and support our Liberation Day every year. This year is no different - next week the island will again be welcoming a small contingent of the Gurkha Company. Guernseyman Lieutenant-Colonel Colin Vaudin has written to me as follows: "I had the honour of commanding Nepal Ghurkha soldiers in Afghanistan in 2013. They are truly the bravest of the brave and the most generous of the generous. This year is the Ghurkha 200th anniversary where we recognise the 200 years of service by Nepali Ghurkhas to the Crown. They have always helped us in our darkest hours, it is now for us to help them in the country's darkest hour." The Bailiff's Disaster Relief Fund has existed since 2001. The purpose of the Fund is to act as a focus for Guernsey donations in support of fund raising initiatives promoted by the Disasters Emergency Committee, an English registered charity. The Disasters Emergency Committee unites a number of leading independent humanitarian agencies in the United Kingdom in their efforts to maximise donations from the British public in order to contribute to an effective humanitarian response to major disasters overseas. The policy of my predecessors and myself has been to promote appeals where a disaster has been declared by the Disasters Emergency Committee provided that the States of Guernsey Overseas Aid Commission has also seen fit to support it with public funds. The decision taken by the DEC to declare a disaster and solicit funds is a compelling and irresistible one. I am sure we were grateful that our Overseas Aid Commission was swiftly off the mark in assisting the DEC in its efforts to provide, as soon as possible, the essentials of life to a desperate and traumatised country. The Bailiff's Disaster Relief Fund provides a facility through which donations by Islanders can be channelled to the Disasters Emergency Committee. It is not intended to discourage would be donors from making donations to local or other charities of their choice. The intention of the Bailiff's Fund is to provide a convenient easy way of donating and to assist donors who are uncertain whether to make a donation to one charity rather than another. I believe it would be helpful if the media would publicise the names of the individual charities that benefit under the umbrella of the Disasters Emergency Committee, which is renowned as a cost conscious charity. The need to assist The pictures and stories coming out of Nepal show families ripped apart by this disaster. Survivors are in need of urgent medical help, shelter, food and water. In many cases, they have lost everything and the relief organisations are ready to help them rebuild. However, they need the financial resources to enable them to respond. How to give. Anyone wishing to make a donation through the Bailiff's Disaster Relief Fund can do so as follows: By bank transfer: Bank: Nat West Bank, Guernsey Sort Code: 60-09-20 Account Number: 74070487 In person at the bank counter: Any branch of NatWest in the Bailiwick for the account of Bailiff's Disaster Relief Fund , number 74070487 By post: Cheques may be made payable to Bailiff's Disaster Relief Fund and sent to The Bailiff's Chambers, Royal Court House, St. Peter Port, GY1 2NZ In addition, it is hoped that within the next day or so it will be possible to make online donations. Further information in this regard will be issued as soon as possible.
+Bailiff invites the Bailiwick to subscribe to a farewell gift for Mrs. Lynda Walker
 
-The Disasters Emergency Committee The relief effort is co-ordinated by the Disasters Emergency Committee, which distributes funds to such of its member agencies as will be playing a role in a particular disaster relief operation. The member agencies are the following:
+On the 6 th September 2015 we were all shocked and deeply saddened to learn of the sudden and unexpected death of our Lieutenant-Governor, Air Marshal Peter Walker CB, CBE. I was moved by the sincere sense of loss felt throughout the Bailiwick and for the moving tributes paid by so many to Air Marshal Walker, coupled with an outpouring of sympathy and messages of condolence for Mrs. Walker and the members of her family.
 
-Age International | Islamic Relief
+In the normal course of events Air Marshal Walker's term of office would have ended in the spring of next year and I would, at that time, have invited subscriptions towards a farewell gift for the Air Marshal and Mrs. Walker.
 
-Action Aid | Merlin
+The views expressed during the past three weeks leave me in no doubt as to the level of appreciation of the way in which both Air Marshal Walker and Mrs. Walker have discharged their duties during his term of office as our Lieutenant-Governor. I am certain that many islanders will wish to have the opportunity of expressing, in a tangible way, their thanks for Air Marshal and Mrs. Walker's unstinting service to the Bailiwick.
 
-British Red Cross | Oxfam
+I am therefore inviting the people of the Bailiwick to donate towards a gift which will be presented privately to Mrs. Walker. A list of subscribers will be given to Mrs. Walker and published in due course.
 
-CAFOD | Plan
+The Gift Fund will remain open until 31 st October 2015 and anyone wishing to make a donation to the Fund can do so as follows:
 
-Care | Save the Children
+By bank transfer: Bank: Nat West Bank, Guernsey Sort Code: 60-09-20 Account Number: 74292420
 
-Christian Aid | Tear Fund
+Please ensure that you state the name of the person(s) making the gift. This can be done by completing the 'reference' box when making the payment. In person at the bank counter: Any branch of NatWest in the Bailiwick for the account of Gift Fund , number 74292420-please ensure that you give the bank cashier the name of the person(s) making the gift. By post: Cheques may be made payable to Gift Fund and sent to The Bailiff's Chambers, Royal Court House, St. Peter Port, GY1 2NZ. Please ensure that you state the name of the person(s) making the gift.
 
-Concern Worldwide | World Vision
+Whilst all the above options request that the name of the person(s) making the gift is stated, anonymous gifts can be made - simply state "anon" in place of giving a name
 
-Contact information Bailiff's Chambers Royal Court House St Peter Port Guernsey GY1 2NZ Tel: (01481) 725277
+SIR RICHARD COLLAS Bailiff
 
 - Contact Us
 
