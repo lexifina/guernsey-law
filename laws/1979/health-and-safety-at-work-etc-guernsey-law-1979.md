@@ -1,4 +1,4 @@
-# Health and Safety at Work etc Guernsey Law 1979
+# Health and Safety at Work etc Guernsey Law 1979 Consolidated text
 
 Consolidated text 
 ©  States of Guernsey  v.0003 1 
