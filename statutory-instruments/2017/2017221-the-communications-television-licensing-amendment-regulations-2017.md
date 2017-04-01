@@ -1,64 +1,56 @@
 # 2017221 The Communications Television Licensing Amendment Regulations 2017
 
-Skip to content View accessibility statement
+Statutory Instruments
 
-## Search this site
+## 2017 No. 221
 
-Home > Laws > Superseded Revised Editions > The Communications (Television Licensing) (Amendment) Regulations 2017
+Electronic Communications
+
+Broadcasting
 
 ## The Communications (Television Licensing) (Amendment) Regulations 2017
 
-View PDF (280 KB)
+Made
 
-Page Content
+28th February 2017
 
-The Communications (Television Licensing) (Amendment) Regulations 2017
+Laid before Parliament
 
-JERSEY
+1st March 2017
 
-REVISED EDITION OF THE LAWS
+Coming into force
 
-06.124.10
+1st April 2017
 
-APPENDIX
+The Secretary of State makes these Regulations in exercise of the powers conferred by sections 365(1) and (4) and 402(3)(a) and (c) of the Communications Act 2003 (“the CA 2003”)( 1 ), as extended by—
 
-R&O.35/2017
+(a) the Communications (Bailiwick of Guernsey) Order 2003( 2 );
 
-The Communications (Television Licensing) (Amendment) Regulations 2017
+(b) the Communications (Jersey) Order 2003( 3 );
 
-Registered by the Royal Court 17th March 2017
+(c) the Communications (Isle of Man) Order 2003( 4 );
 
-Coming into force 1st April 2017
+(d) the Communications (Bailiwick of Guernsey) Order 2004( 5 );
 
-THE SECRETARY OF STATE makes these Regulations in exercise of the powers conferred by sections 365(1) and (4) and 402(3)(a) and (c) of the Communications Act 2003 (“the CA 2003”), as extended by –
-
-(a) the Communications (Bailiwick of Guernsey) Order 2003;
-
-(b) the Communications (Jersey) Order 2003 [1] ;
-
-(c) the Communications (Isle of Man) Order 2003;
-
-(d) the Communications (Bailiwick of Guernsey) Order 2004;
-
-(e) the Broadcasting and Communications (Jersey) Order 2004 [2] .
+(e) the Broadcasting and Communications (Jersey) Order 2004( 6 ).
 
 The Treasury has consented to the making of these Regulations in accordance with section 365(6) of the CA 2003.
 
-1 Citation, commencement and effect
+### Citation, commencement and effect
 
-(1) These Regulations may be cited as the Communications (Television Licensing) (Amendment) Regulations 2017.
+1. —(1) These Regulations may be cited as the Communications (Television Licensing) (Amendment) Regulations 2017.
 
-(2) They shall come into force on 1st April 2017.
+(2) They come into force on 1st April 2017.
 
 (3) They have effect in respect of TV licences issued on or after 1st April 2017.
 
-2 Amendment of the Communications (Television Licensing) Regulations 2004
+### Amendment of the Communications (Television Licensing) Regulations 2004
 
-The Communications (Television Licensing) Regulations 2004 [3] are amended in accordance with regulations 3 to 6.
+2. The Communications (Television Licensing) Regulations 2004( 7 ) are amended in accordance with regulations 3 to 6 .
 
-3 Amendment of Schedule 1 (issue fees for TV licences)
+### Amendment of Schedule 1 (issue fees for TV licences)
 
-(1) The Table in Schedule 1 is amended as follows.
+3. —(1) The Table in Schedule 1 is amended as follows.
 
 (2) In the third column of the row relating to TV licence (black and white only) General Form for “£49.00” substitute “£49.50”.
 
@@ -68,11 +60,11 @@ The Communications (Television Licensing) Regulations 2004 [3] are amended in ac
 
 (5) In the third column of the row relating to TV licence (including colour) Multiple Form for “£145.50” substitute “£147.00”.
 
-4 Amendment of Schedule 2 (fees for TV licences payable by instalments)
+### Amendment of Schedule 2 (fees for TV licences payable by instalments)
 
-(1) Schedule 2 is amended as follows.
+4. —(1) Schedule 2 is amended as follows.
 
-(2) In paragraph 2(1) –
+(2) In paragraph 2(1)—
 
 (a) for “£37.64” substitute “£38.00”;
 
@@ -88,7 +80,7 @@ The Communications (Television Licensing) Regulations 2004 [3] are amended in ac
 
 (7) In paragraph 7(6)(b) for “2010” substitute “2017”.
 
-(8) In paragraph 7(6), in the words after sub-paragraph (b) –
+(8) In paragraph 7(6), in the words after sub-paragraph (b)—
 
 (a) for “£84.90” substitute “£85.15”;
 
@@ -98,9 +90,9 @@ The Communications (Television Licensing) Regulations 2004 [3] are amended in ac
 
 (10) In paragraph 9(a) for “£5.60” substitute “£6.00”.
 
-(11) For paragraph 9(c) substitute –
+(11) For paragraph 9(c) substitute—
 
-“(c) the amount of each of the first 7 of those instalments is to be £6.00 and the amount of each of the remaining 18 instalments is to be £5.50.”.
+“ (c) the amount of each of the first 7 of those instalments is to be £6.00 and the amount of each of the remaining 18 instalments is to be £5.50. ” .
 
 (12) In paragraph 11(1) for “£74.00” substitute “£75.50”.
 
@@ -114,7 +106,7 @@ The Communications (Television Licensing) Regulations 2004 [3] are amended in ac
 
 (17) In paragraph 14(2)(a) for “£9.30” substitute “£9.45”.
 
-(18) In paragraph 14(2)(b) –
+(18) In paragraph 14(2)(b)—
 
 (a) for “£11.65” substitute “£11.85”;
 
@@ -136,7 +128,7 @@ The Communications (Television Licensing) Regulations 2004 [3] are amended in ac
 
 (26) In paragraph 16(2)(a) for “£11.70” substitute “£11.85”.
 
-(27) In paragraph 16(2)(b) –
+(27) In paragraph 16(2)(b)—
 
 (a) for “£14.65” substitute “£14.85”;
 
@@ -148,7 +140,7 @@ The Communications (Television Licensing) Regulations 2004 [3] are amended in ac
 
 (30) In paragraph 17(2)(a) for “£13.50” substitute “£13.65”.
 
-(31) In paragraph 17(2)(b) –
+(31) In paragraph 17(2)(b)—
 
 (a) for “£16.90” substitute “£17.10”;
 
@@ -158,21 +150,21 @@ The Communications (Television Licensing) Regulations 2004 [3] are amended in ac
 
 (33) In paragraph 17(2)(d) for “4 instalments to be £33.75” substitute “first 3 instalments to be £34.15 and the amount of the final instalment to be £34.05”.
 
-5 Amendment of Schedule 3 (fees for interim TV licences)
+### Amendment of Schedule 3 (fees for interim TV licences)
 
-(1) Schedule 3 is amended as follows.
+5. —(1) Schedule 3 is amended as follows.
 
 (2) In the Table, in the third column of the row relating to Interim TV licence (black and white only) (not in the Channel Islands or the Isle of Man) for “£4.08” substitute “£4.125”.
 
-(3) In the Table, in the third column of the row relating to Interim TV licence (including colour) (not in the Channel Islands or the Isle of Man) for “£12.12” substitute “£12.25”.
+(3) In the Table, in the third column of the row relating to Interim TV licence (including colour) (not in the Channel Islands or the Isle of Man) for “£12.12” substitute “12.25”.
 
-(4) In paragraph 1(5)(b) for “£145.50” substitute “£147.00”.
+(4) In paragraph 1(5)(b) for “£145.50” substitute “147.00”.
 
-6 Amendment of Schedule 5 (TV licence fees for hotels and hospitality areas and mobile units)
+### Amendment of Schedule 5 (TV licence fees for hotels and hospitality areas and mobile units)
 
-(1) Schedule 5 is amended as follows.
+6. —(1) Schedule 5 is amended as follows.
 
-(2) In paragraph 1, in the definition of “relevant amount” –
+(2) In paragraph 1, in the definition of “relevant amount”—
 
 (a) in paragraph (a) for “£49.00” substitute “£49.50”;
 
@@ -182,377 +174,128 @@ The Communications (Television Licensing) Regulations 2004 [3] are amended in ac
 
 (4) In paragraph 3(1)(b) for “£145.50” substitute “£147.00”.
 
- | karen bradley
+Karen Bradley
 
-karen bradley
+Secretary of State
 
-28th February 2017 | Secretary of State Department for Culture, Media and Sport
+Department for Culture, Media and Sport
 
 28th February 2017
-
-Secretary of State Department for Culture, Media and Sport
-
-We consent: | gutto bebb david evennett
 
 We consent:
 
-gutto bebb david evennett
+Gutto Bebb
 
-28th February 2017 | Two of the Lords Commissioners of Her Majesty’s Treasury
-
-28th February 2017
+David Evennett
 
 Two of the Lords Commissioners of Her Majesty’s Treasury
 
-SCHEDULE
+28th February 2017
 
-Regulation 4(4), (6) and (9)
+Regulation 4(4) , (6) and (9)
 
-Table 1
+### SCHEDULE
 
-Column 1 | Column 2 | Column 3 | Column 4 | Column 5 | Column 6 | Column 7
-
-Column 1
-
-Column 2
-
-Column 3
-
-Column 4
-
-Column 5
-
-Column 6
-
-Column 7
-
-Date by which
-  instalment is to be paid | Amount of instalment payment
-
-Date by which instalment is to be paid
-
-Amount of instalment payment
-
-Date on which the licence is issued (“the
-  issue date”) | £85.15 | £79.65 | £73.00 | £64.95 | £54.85 | £41.85
-
-Date on which the licence is issued (“the issue date”)
-
-£85.15
-
-£79.65
-
-£73.00
-
-£64.95
-
-£54.85
-
-£41.85
-
-The last day of the period of 1 month beginning
-  on the day immediately following the issue date | £12.37 | £13.47 | £14.80 | £16.41 | £18.43 | £21.03
-
-The last day of the period of 1 month beginning on the day immediately following the issue date
-
-£12.37
-
-£13.47
-
-£14.80
-
-£16.41
-
-£18.43
-
-£21.03
-
-The last day of the period of 2 months beginning
-  on the day immediately following the issue date | £12.37 | £13.47 | £14.80 | £16.41 | £18.43 | £21.03
-
-The last day of the period of 2 months beginning on the day immediately following the issue date
-
-£12.37
-
-£13.47
-
-£14.80
-
-£16.41
-
-£18.43
-
-£21.03
-
-The last day of the period of 3 months beginning
-  on the day immediately following the issue date | £12.37 | £13.47 | £14.80 | £16.41 | £18.43 | £21.03
-
-The last day of the period of 3 months beginning on the day immediately following the issue date
-
-£12.37
-
-£13.47
-
-£14.80
-
-£16.41
-
-£18.43
-
-£21.03
-
-The last day of the period of 4 months beginning
-  on the day immediately following the issue date | £12.37 | £13.47 | £14.80 | £16.41 | £18.43 | £21.03
-
-The last day of the period of 4 months beginning on the day immediately following the issue date
-
-£12.37
-
-£13.47
-
-£14.80
-
-£16.41
-
-£18.43
-
-£21.03
-
-The last day of the period of 5 months beginning
-  on the day immediately following the issue date | £12.37 | £13.47 | £14.80 | £16.41 | £18.43 | £21.03
-
-The last day of the period of 5 months beginning on the day immediately following the issue date
-
-£12.37
-
-£13.47
-
-£14.80
-
-£16.41
-
-£18.43
-
-£21.03
-
-Table 2
+#### Table 1
 
 Column 1 | Column 2 | Column 3 | Column 4 | Column 5 | Column 6 | Column 7
 
-Column 1
+Date by which instalment is to be paid | Amount of instalment payment
 
-Column 2
+Date on which the licence is issued (“the issue date”) | £85.15 | £79.65 | £73.00 | £64.95 | £54.85 | £41.85
 
-Column 3
+The last day of the period of 1 month beginning on the day immediately following the issue date | £12.37 | £13.47 | £14.80 | £16.41 | £18.43 | £21.03
 
-Column 4
+The last day of the period of 2 months beginning on the day immediately following the issue date | £12.37 | £13.47 | £14.80 | £16.41 | £18.43 | £21.03
 
-Column 5
+The last day of the period of 3 months beginning on the day immediately following the issue date | £12.37 | £13.47 | £14.80 | £16.41 | £18.43 | £21.03
 
-Column 6
+The last day of the period of 4 months beginning on the day immediately following the issue date | £12.37 | £13.47 | £14.80 | £16.41 | £18.43 | £21.03
 
-Column 7
+The last day of the period of 5 months beginning on the day immediately following the issue date | £12.37 | £13.47 | £14.80 | £16.41 | £18.43 | £21.03
 
-Date by which
-  instalment is to be paid | Amount of instalment payment
+#### Table 2
 
-Date by which instalment is to be paid
+Column 1 | Column 2 | Column 3 | Column 4 | Column 5 | Column 6 | Column 7
 
-Amount of instalment payment
+Date by which instalment is to be paid | Amount of instalment payment
 
-Date on which the licence is issued (“the
-  issue date”) | £85.75 | £80.20 | £73.50 | £65.35 | £55.15 | £42.00
+Date on which the licence is issued (“the issue date”) | £85.75 | £80.20 | £73.50 | £65.35 | £55.15 | £42.00
 
-Date on which the licence is issued (“the issue date”)
+The last day of the period of 1 month beginning on the day immediately following the issue date | £12.25 | £13.36 | £14.70 | £16.33 | £18.37 | £21.00
 
-£85.75
+The last day of the period of 2 months beginning on the day immediately following the issue date | £12.25 | £13.36 | £14.70 | £16.33 | £18.37 | £21.00
 
-£80.20
+The last day of the period of 3 months beginning on the day immediately following the issue date | £12.25 | £13.36 | £14.70 | £16.33 | £18.37 | £21.00
 
-£73.50
+The last day of the period of 4 months beginning on the day immediately following the issue date | £12.25 | £13.36 | £14.70 | £16.33 | £18.37 | £21.00
 
-£65.35
+The last day of the period of 5 months beginning on the day immediately following the issue date | £12.25 | £13.36 | £14.70 | £16.33 | £18.37 | £21.00
 
-£55.15
-
-£42.00
-
-The last day of the period of 1 month beginning
-  on the day immediately following the issue date | £12.25 | £13.36 | £14.70 | £16.33 | £18.37 | £21.00
-
-The last day of the period of 1 month beginning on the day immediately following the issue date
-
-£12.25
-
-£13.36
-
-£14.70
-
-£16.33
-
-£18.37
-
-£21.00
-
-The last day of the period of 2 months beginning
-  on the day immediately following the issue date | £12.25 | £13.36 | £14.70 | £16.33 | £18.37 | £21.00
-
-The last day of the period of 2 months beginning on the day immediately following the issue date
-
-£12.25
-
-£13.36
-
-£14.70
-
-£16.33
-
-£18.37
-
-£21.00
-
-The last day of the period of 3 months beginning
-  on the day immediately following the issue date | £12.25 | £13.36 | £14.70 | £16.33 | £18.37 | £21.00
-
-The last day of the period of 3 months beginning on the day immediately following the issue date
-
-£12.25
-
-£13.36
-
-£14.70
-
-£16.33
-
-£18.37
-
-£21.00
-
-The last day of the period of 4 months beginning
-  on the day immediately following the issue date | £12.25 | £13.36 | £14.70 | £16.33 | £18.37 | £21.00
-
-The last day of the period of 4 months beginning on the day immediately following the issue date
-
-£12.25
-
-£13.36
-
-£14.70
-
-£16.33
-
-£18.37
-
-£21.00
-
-The last day of the period of 5 months beginning
-  on the day immediately following the issue date | £12.25 | £13.36 | £14.70 | £16.33 | £18.37 | £21.00
-
-The last day of the period of 5 months beginning on the day immediately following the issue date
-
-£12.25
-
-£13.36
-
-£14.70
-
-£16.33
-
-£18.37
-
-£21.00
-
-Table 3
+#### Table 3
 
 Column 1 | Column 2 | Column 3 | Column 4 | Column 5
 
-Column 1
+Date by which instalment is to be paid | Amount of instalment payment
 
-Column 2
+Date on which the licence is issued (“the issue date”) | £24.50 | £29.40 | £36.75 | £49.00
 
-Column 3
+The last day of the period of 1 month beginning on the day immediately following the issue date | £24.50 | £29.40 | £36.75 | £49.00
 
-Column 4
+The last day of the period of 2 months beginning on the day immediately following the issue date | £24.50 | £29.40 | £36.75 | £49.00
 
-Column 5
+The last day of the period of 3 months beginning on the day immediately following the issue date | £24.50 | £29.40 | £36.75 | 
 
-Date by which
-  instalment is to be paid | Amount of instalment payment
+The last day of the period of 4 months beginning on the day immediately following the issue date | £24.50 | £29.40 |  | 
 
-Date by which instalment is to be paid
+The last day of the period of 5 months beginning on the day immediately following the issue date | £24.50 |  |  | 
 
-Amount of instalment payment
+### EXPLANATORY NOTE
 
-Date on which the licence is issued (“the
-  issue date”) | £24.50 | £29.40 | £36.75 | £49.00
+(This note is not part of the Regulations)
 
-Date on which the licence is issued (“the issue date”)
+These Regulations amend the Communications (Television Licensing) Regulations 2004 ( S.I. 2004/692 ) by providing for increases in—
 
-£24.50
+(a) the amount payable for certain categories of TV licence, and
 
-£29.40
+(b) the amount of each instalment for certain categories of TV licence which are payable in instalments.
 
-£36.75
+In summary—
 
-£49.00
+(a) the amount payable for a basic colour TV licence is increased from £145.50 to £147.00 and for a basic black and white TV licence is increased from £49.00 to £49.50 (see regulations 3 and 6);
 
-The last day of the period of 1 month beginning
-  on the day immediately following the issue date | £24.50 | £29.40 | £36.75 | £49.00
+(b) the instalments for a budget instalment licence and for an easy entrance licence are increased so that in each case the total amount payable is increased from £145.50 to £147.00 (see regulation 4);
 
-The last day of the period of 1 month beginning on the day immediately following the issue date
+(c) the instalments for a premium instalment licence (a colour TV licence payable in quarterly instalments) (not available in the Channel Islands of the Isle of Man) are increased so that the total amount payable is increased from £150.50 to £152.00 (see regulation 4);
 
-£24.50
+(d) the amount payable for each month for a colour interim TV licence (relevant to any person who is 74 years of age and who will therefore become eligible for a free licence in less than a year) is increased from £12.12 to £12.25 and for a black and white interim TV licence is increased from £4.08 to £4.125 (interim licences are not available in the Channel Islands or the Isle of Man) (see regulation 5).
 
-£29.40
+An impact assessment has not been produced for this instrument as no impact on the private or voluntary sectors is foreseen.
 
-£36.75
+( 1 )
 
-£49.00
+2003 c. 21 .
 
-The last day of the period of 2 months beginning
-  on the day immediately following the issue date | £24.50 | £29.40 | £36.75 | £49.00
+( 2 )
 
-The last day of the period of 2 months beginning on the day immediately following the issue date
+S.I. 2003/3195 , as amended by S.I. 2006/3325 ; there are other amending instruments not relevant these Regulations. Article 6 of the Order extends section 402(3)(a) and (c) of the Communications Act 2003 to Guernsey.
 
-£24.50
+( 3 )
 
-£29.40
+S.I. 2003/3197 , as amended by S.I. 2006/3324 ; there are other amending instruments but none is relevant. Article 6 of the Order extends section 402(3)(a) and (c) of the CA 2003 to Jersey.
 
-£36.75
+( 4 )
 
-£49.00
+S.I. 2003/3198 , as amended by S.I. 2007/278 ; there are other amending instruments but none is relevant. Article 6 of the Order extends sections 365(1) and (4) and 402(3)(a) and (c) of the CA 2003 to the Isle of Man.
 
-The last day of the period of 3 months beginning
-  on the day immediately following the issue date | £24.50 | £29.40 | £36.75 | 
+( 5 )
 
-The last day of the period of 3 months beginning on the day immediately following the issue date
+S.I. 2004/307 , to which there are amendments not relevant to these Regulations. Article 4 of the Order extends section 365(1) and (4) of the CA 2003 to Guernsey.
 
-£24.50
+( 6 )
 
-£29.40
+S.I. 2004/308 , to which there are amendments not relevant these Regulations. Article 4 of the Order extends section 365(1) and (4) of the CA 2003 to Jersey.
 
-£36.75
+( 7 )
 
-The last day of the period of 4 months beginning
-  on the day immediately following the issue date | £24.50 | £29.40 |  | 
-
-The last day of the period of 4 months beginning on the day immediately following the issue date
-
-£24.50
-
-£29.40
-
-The last day of the period of 5 months beginning
-  on the day immediately following the issue date | £24.50 |  |  | 
-
-The last day of the period of 5 months beginning on the day immediately following the issue date
-
-£24.50
-
-[1] chapter 06.117
-
-[2] chapter 06.110
-
-[3] chapter 06.122
-
-Page Last Updated: 28 Feb 2023
+S.I. 2004/692 , amended by S.I. 2005/606 , 2006/619 , 2007/718 , 2008/643 , 2009/505 , 2010/640 , 2010/1881 , 2011/2581 , 2012/700 , 2013/1854 , 2015/643 , 2016/704 .
