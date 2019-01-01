@@ -8,7 +8,7 @@ Home > Laws > Current Laws > Competition Regulatory Authority (Jersey) Law 2001
 
 ## Competition Regulatory Authority (Jersey) Law 2001
 
-View PDF (281 KB)
+View PDF (294 KB)
 
 - 01 Jan 2019
 
@@ -28,7 +28,9 @@ Year
 
 Day and month fields must contain at least 1 number, the year field must contain 4 numbers.
 
-### Showing the law from 02 Oct 2026 to Current
+This is not the most recent version.
+
+### Showing the law from 01 Jan 2019 to 10 Jul 2020
 
 Page Content
 
@@ -38,7 +40,7 @@ Official Consolidated Version
 
 This is an official version of consolidated legislation compiled and issued under the authority of the Legislation (Jersey) Law 2021.
 
-Showing the law from 2 October 2026 to Current
+Showing the law from 1 January 2019 to 10 July 2020
 
 Competition Regulatory Authority (Jersey) Law 2001
 
@@ -102,7 +104,7 @@ A LAW to constitute a body corporate to be known as the Jersey Competition Regul
 
 Commencement [ see endnotes ]
 
-1 Interpretation [2]
+1 Interpretation
 
 In this Law, unless the context otherwise requires –
 
@@ -116,7 +118,7 @@ In this Law, unless the context otherwise requires –
 
 “member” means member of the Authority;
 
-“Minister” means the Minister for Economic Development .
+“Minister” means the Chief Minister. [2]
 
 2 Establishment of Authority
 
@@ -346,7 +348,7 @@ The income of the Authority shall not be liable to income tax under the Income T
 
 ( b ) contain such transitional, consequential, incidental or supplementary provisions as appear to the Minister to be necessary or expedient for the purposes of the Order.
 
-( 3 ) [14]
+( 3 ) The Subordinate Legislation (Jersey) Law 1960 shall apply to Orders made under this Law.
 
 21 Citation
 
@@ -356,7 +358,7 @@ Endnotes
 
 Table of Legislation History
 
-Legislation | Year and No | Commencement | ◦ Projet No (where applicable)
+Legislation | Year and No | Commencement | ◦Projet No (where applicable)
 
 Legislation
 
@@ -364,114 +366,75 @@ Year and No
 
 Commencement
 
-◦ Projet No (where applicable)
+◦Projet No (where applicable)
 
 Competition Regulatory Authority (Jersey)
-  Law 2001 | L.12 /2001 | 1 May 2001 ( R&O.80 /2001 ) | P.191 /2000
+  Law 2001 | L.12/2001 | 1 May 2001 ( R&O.80/2001 ) | P.191/2000
 
 Competition Regulatory Authority (Jersey) Law 2001
 
-L.12 /2001
+L.12/2001
 
-1 May 2001 ( R&O.80 /2001 )
+1 May 2001 ( R&O.80/2001 )
 
-P.191 /2000
+P.191/2000
 
 States of Jersey (Amendments and Construction
-  Provisions No. 4) (Jersey) Regulations 2005 | R&O.44 /2005 | 9 December 2005 | P.58 /2005
+  Provisions No. 4) (Jersey) Regulations 2005 | R&O.44/2005 | 9 December 2005 | P.58/2005
 
 States of Jersey (Amendments and Construction Provisions No. 4) (Jersey) Regulations 2005
 
-R&O.44 /2005
+R&O.44/2005
 
 9 December 2005
 
-P.58 /2005
+P.58/2005
 
 Public Finances (Consequential Amendments)
-  (Jersey) Regulations 2005 | R&O.126 /2005 | 9 December 2005 | P.203 /2005
+  (Jersey) Regulations 2005 | R&O.126/2005 | 9 December 2005 | P.203/2005
 
 Public Finances (Consequential Amendments) (Jersey) Regulations 2005
 
-R&O.126 /2005
+R&O.126/2005
 
 9 December 2005
 
-P.203 /2005
+P.203/2005
 
 Comptroller and Auditor General (Jersey) Law
-  2014 | L.25 /2014 | 17 November 2014 | P.98 /2014
+  2014 | L.25/2014 | 17 November 2014 | P.98/2014
 
 Comptroller and Auditor General (Jersey) Law 2014
 
-L.25 /2014
+L.25/2014
 
 17 November 2014
 
-P.98 /2014
+P.98/2014
 
 States of Jersey (Transfer of Functions No. 8)
-  (Miscellaneous Transfers) (Jersey) Regulations 2015 | R&O.158 /2015 | 1 January 2016 | P.46 /2015 (re-issue)
+  (Miscellaneous Transfers) (Jersey) Regulations 2015 | R&O.158/2015 | 1 January 2016 | P.46/2015 (re-issue)
 
 States of Jersey (Transfer of Functions No. 8) (Miscellaneous Transfers) (Jersey) Regulations 2015
 
-R&O.158 /2015
+R&O.158/2015
 
 1 January 2016
 
-P.46 /2015 (re-issue)
+P.46/2015 (re-issue)
 
 States of Jersey (Appointment Procedures) (Jersey) Law
-  2018 | L.13 /2018 | 11 May 2018 | P.97 /2017 (re-issue)
+  2018 | L.13/2018 | 11 May 2018 | P.97/2017 (re-issue)
 
 States of Jersey (Appointment Procedures) (Jersey) Law 2018
 
-L.13 /2018
+L.13/2018
 
 11 May 2018
 
-P.97 /2017 (re-issue)
+P.97/2017 (re-issue)
 
-States of Jersey (Transfer of Responsibilities and
-  Functions) (Competition, Unregistered Rights and Trade Marks) (Jersey) Order
-  2020 | R&O.93 /2020 | 11 July 2020 | 
-
-States of Jersey (Transfer of Responsibilities and Functions) (Competition, Unregistered Rights and Trade Marks) (Jersey) Order 2020
-
-R&O.93 /2020
-
-11 July 2020
-
-Legislation (Jersey) Law 2021 | L.8 /2021 | 28 September 2021 ( R&O.112 /2021 ) | P.26 /2021
-
-Legislation (Jersey) Law 2021
-
-L.8 /2021
-
-28 September 2021
-
-( R&O.112 /2021 )
-
-P.26 /2021
-
-States of Jersey (Ministerial Offices –
-  Minister for Sustainable Economic Development) Order 2023 | R&O.102 /2023 | 24 November 2023 | 
-
-States of Jersey (Ministerial Offices – Minister for Sustainable Economic Development) Order 2023
-
-R&O.102 /2023
-
-24 November 2023
-
-States of Jersey (Transfer of Functions) Order 2026 | R&O.102 /2026 | 2 October 2026 | 
-
-States of Jersey (Transfer of Functions) Order 2026
-
-R&O.102 /2026
-
-2 October 2026
-
-◦ Projets available at www.statesassembly.gov.je
+◦Projets available at www.statesassembly.gov.je
 
 Table of Renumbered Provisions
 
@@ -497,30 +460,28 @@ Table of Endnote References
 
 [1] This Law has been amended by the States of Jersey (Amendments and Construction Provisions No. 4) (Jersey) Regulations 2005. The amendments replace all references to a Committee of the States of Jersey with a reference to a Minister of the States of Jersey, and remove and add defined terms appropriately, consequentially upon the move from a committee system of government to a ministerial system of government
 
-[2] Article 1 amended by L.25 /2014, R&O.158 /2015, R&O.93 /2020, R&O.102 /2023, R&O.102 /2026
+[2] Article 1 amended by L.25/2014, R&O.158/2015
 
-[3] Article 3(1) amended by L.13 /2018
+[3] Article 3(1) amended by L.13/2018
 
-[4] Article 3(3) substituted by L.13 /2018
+[4] Article 3(3) substituted by L.13/2018
 
-[5] Article 3( 3A ) inserted by L.13 /2018
+[5] Article 3(3A) inserted by L.13/2018
 
-[6] Article 4(6) inserted by L.13 /2018
+[6] Article 4(6) inserted by L.13/2018
 
-[7] Article 11 repealed by R&O.126 /2005
+[7] Article 11 repealed by R&O.126/2005
 
-[8] Article 13(3) amended by R&O.158 /2015
+[8] Article 13(3) amended by R&O.158/2015
 
-[9] Article 13(5) amended by R&O.158 /2015
+[9] Article 13(5) amended by R&O.158/2015
 
-[10] Article 14(1) amended by R&O.158 /2015
+[10] Article 14(1) amended by R&O.158/2015
 
-[11] Article 14(3) amended by R&O.158 /2015
+[11] Article 14(3) amended by R&O.158/2015
 
-[12] Article 17(1) amended by L.25 /2014
+[12] Article 17(1) amended by L.25/2014
 
-[13] Article 17(3) amended by L.25 /2014
+[13] Article 17(3) amended by L.25/2014
 
-[14] Article 20(3) deleted by L.8 /2021
-
-Page Last Updated: 02 Oct 2026
+Page Last Updated: 10 Dec 2024
