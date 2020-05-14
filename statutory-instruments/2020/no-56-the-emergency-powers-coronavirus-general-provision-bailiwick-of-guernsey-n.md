@@ -1,4 +1,4 @@
-# No 56 The Emergency Powers Coronavirus General Provision Bailiwick of Guernsey No 2 Regulations 2020 Consolidated text
+# No 56 The Emergency Powers Coronavirus General Provision Bailiwick of Guernsey No 2 Regulations 2020
 
 Consolidated text 
  
